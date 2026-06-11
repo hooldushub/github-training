@@ -12,3 +12,7 @@
 - What is a branch?
 - What is a pull request?
 - How does GitHub connect with Lovable?
+
+## Practice task
+
+Today I created a new branch and edited a file outside the main branch.
