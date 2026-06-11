@@ -10,3 +10,9 @@ My first GitHub training repository
 ## My first project idea
 
 I want to use GitHub for digital projects, websites, and learning environments.
+
+## Useful GitHub terms
+
+- Repository: a project folder on GitHub.
+- Commit: a saved change in the project history.
+- README: the main description file of the project.
